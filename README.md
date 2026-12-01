@@ -25,7 +25,7 @@ TNT는 영상을 올리면 장면 분할, 음성 인식, 화면 속 글자 인�
 | 영역 | 기술 |
 | --- | --- |
 | Backend | Python, FastAPI, Celery |
-| AI | PyTorch, Whisper(음성 인식), EasyOCR(글자 인식), CLIP, PySceneDetect(장면 분할), LightGBM |
+| AI | PyTorch, Whisper(음성 인식), CLIP, VideoMAE(시각적 중요도), EasyOCR(글자 인식), PySceneDetect(장면 분할), GPT-4o-mini Vision(제목 생성) |
 | Frontend | React, Zustand, Tailwind CSS, Vite |
 | Database | MongoDB, Redis |
 | Infra | Docker Compose, Nginx |
